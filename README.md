@@ -15,7 +15,7 @@ A collection of step-by-step walkthroughs (write-ups) of vulnerable virtual mach
 | [AC-C0lddBox](./AC-C0lddBox/) | Walktrough of the C0lddBox machine | Easy |
 | [AC-HackMePlease](./AC-HackMePlease/) | Walktrough of the HackMePlease machine | Easy/Medium |
 | [AC-ICA1](./AC-ICA1/) | Walktrough of the Project ICA1 machine | Easy |
-| [AC-Chronos](./AC-Chronos/) | Soon Walktrough of the Project ICA1 machine | Medium |
+| [AC-Chronos](./AC-Chronos/) | Walktrough of the Project ICA1 machine | Medium |
 
 ## Repository Structure
  
@@ -29,7 +29,7 @@ CAVulnlabs/
 ├── AC-C0lddBox/
 ├── AC-HackMePlease/
 ├── AC-ICA1/
-├── AC-Chronos/ soon...
+├── AC-Chronos/
 ```
  
 ## Topics Covered
