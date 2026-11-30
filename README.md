@@ -1,65 +1,102 @@
 # CAVulnlabs
- 
-A collection of step-by-step walkthroughs (write-ups) of vulnerable virtual machines and CTF challenges, created for educational purposes. Each write-up covers the full path from reconnaissance to root access, with commands, screenshots, and explanations.
- 
-> 🚧 **This repository is a work in progress.** New write-ups and labs are being added gradually, so the list below will keep growing.
- 
+
+A collection of step-by-step walkthroughs (write-ups) of vulnerable virtual machines and CTF challenges hosted on [VulnHub](https://www.vulnhub.com/), created for educational purposes.
+
+Each write-up documents the penetration testing process, from reconnaissance and enumeration to initial access, exploitation, privilege escalation, and flag retrieval, where applicable. The walkthroughs include commands, screenshots, technical analysis, and explanations of the techniques used.
+
+> 🚧 **This repository is a work in progress.** New write-ups and labs are added gradually.
+
+---
+
 ## Contents
- 
+
 | Lab | Description | Difficulty |
-|-----|-------------|------------|
-| [AC-cybersploit](./AC-cybersploit) | Walkthrough of the Cybersploit machine | Easy |
-| [AC-deathnote](./AC-deathnote) | Walkthrough of the Death Note machine | Easy |
-| [AC-Matrix-breakout-2](./AC-Matrix-breakout-2/) | Walkthrough of the Matrix-breakout-2 machine | Easy |
-| [AC-Bob](./AC-Bob/) | Walkthrough of the Bob machine | Easy/Medium |
-| [AC-C0lddBox](./AC-C0lddBox/) | Walktrough of the C0lddBox machine | Easy |
-| [AC-HackMePlease](./AC-HackMePlease/) | Walktrough of the HackMePlease machine | Easy/Medium |
-| [AC-ICA1](./AC-ICA1/) | Walktrough of the Project ICA1 machine | Easy |
-| [AC-Chronos](./AC-Chronos/) | Walktrough of the Project ICA1 machine | Medium |
+|-----|-------------|-----------|
+| [AC-cybersploit](./AC-cybersploit/) | Walkthrough of the Cybersploit vulnerable machine | Easy |
+| [AC-deathnote](./AC-deathnote/) | Walkthrough of the Death Note vulnerable machine | Easy |
+| [AC-Matrix-breakout-2](./AC-Matrix-breakout-2/) | Walkthrough of the Matrix-Breakout: 2 machine | Easy |
+| [AC-Bob](./AC-Bob/) | Walkthrough of the Bob vulnerable machine | Easy/Medium |
+| [AC-C0lddBox](./AC-C0lddBox/) | Walkthrough of the C0lddBox vulnerable machine | Easy |
+| [AC-HackMePlease](./AC-HackMePlease/) | Walkthrough of the HackMePlease vulnerable machine | Easy/Medium |
+| [AC-ICA1](./AC-ICA1/) | Walkthrough of the Project ICA: 1 machine | Easy |
+| [AC-Chronos](./AC-Chronos/) | Walkthrough of the Chronos: 1 machine | Medium |
+| [AC-Corrosion2](./AC-Corrosion2/) | Walkthrough of the Corrosion 2 machine | Medium — Coming soon |
+
+---
 
 ## Repository Structure
- 
-```
+
+```text
 CAVulnlabs/
 ├── README.md
 ├── AC-cybersploit/
 ├── AC-deathnote/
-├── AC-Matrix-breakout-2/ 
+├── AC-Matrix-breakout-2/
 ├── AC-Bob/
 ├── AC-C0lddBox/
 ├── AC-HackMePlease/
 ├── AC-ICA1/
 ├── AC-Chronos/
-├── AC-/
+└── AC-Corrosion2/
 ```
- 
+
+---
+
 ## Topics Covered
- 
-- Network reconnaissance and scanning (`netdiscover`, `nmap`)
-- Discovering hidden web resources (`dirb`, HTML source analysis, `robots.txt` )
-- Data decoding (Base64, binary)
-- Gaining initial access (SSH)
-- Privilege escalation (kernel exploits from Exploit-DB)
-- Finding and analyzing flags
+
+- Network reconnaissance and host discovery (`netdiscover`, `nmap`)
+- Port scanning and service enumeration
+- Web application enumeration and analysis
+- Discovering hidden resources (`dirb`, `gobuster`, `robots.txt`, HTML source analysis)
+- HTTP request analysis and manipulation (Burp Suite)
+- Data encoding and decoding (Base64, Base58, binary)
+- Password cracking and authentication testing (`hydra`, `wpscan`, where applicable)
+- Initial access and remote shell exploitation
+- Vulnerability research and exploit analysis
+- Linux privilege escalation
+- Exploiting misconfigured permissions and vulnerable services
+- CVE identification and exploitation
+- Flag discovery and retrieval
+- Post-exploitation analysis
+
+---
+
 ## Tools
- 
-Kali Linux, VirtualBox, nmap, netdiscover, dirb, gobuster, mysql, Burp Suite, gcc, hydra, wpscan.
- 
-## Environment
- 
-All machines are run locally in **VirtualBox** on an isolated host-only network (for example, `192.168.x.x/24`). The IP addresses in the write-ups may differ depending on your network configuration.
- 
+
+Kali Linux, VirtualBox, Nmap, Netdiscover, Dirb, Gobuster, Burp Suite, Hydra, WPScan, MySQL, GCC, CyberChef, Netcat, and other tools used throughout individual labs.
+
+---
+
+## Lab Environment
+
+All vulnerable machines are hosted locally in **VirtualBox** using an isolated Host-Only network (e.g., `192.168.x.x/24`).
+
+Kali Linux is used as the primary penetration testing environment.
+
+IP addresses, configurations, and tool outputs shown in individual write-ups may differ depending on the network configuration and lab setup.
+
+---
+
 ## How to Use
- 
-1. Download the image of the machine you want (the link is provided in the corresponding write-up).
-2. Run it in VirtualBox on an isolated network together with Kali Linux.
-3. Follow the write-up step by step, repeating the commands yourself.
+
+1. Download the vulnerable machine image from the source linked in the corresponding write-up.
+2. Import or configure the machine in VirtualBox.
+3. Set up an isolated Host-Only network connecting the target machine and Kali Linux.
+4. Start the target machine and identify its IP address.
+5. Follow the walkthrough, reproducing the commands and analyzing the results.
+
+---
 
 ## Disclaimer
- 
-These materials are created **for educational purposes only**. The techniques described should only be used against your own lab machines or systems you have explicit written permission to test. The author is not responsible for any misuse of this information.
- 
+
+These materials are provided **for educational purposes only** and are intended for use in authorized, isolated laboratory environments.
+
+The techniques described in these write-ups must only be used against systems you own or have explicit authorization to test.
+
+The author assumes no responsibility for misuse of the information provided.
+
+---
+
 ## Acknowledgments
- 
-Thanks to the authors of the virtual machines and the [VulnHub](https://www.vulnhub.com) community for providing a safe environment to practice in.
- 
+
+Thanks to the creators of the vulnerable machines and the [VulnHub](https://www.vulnhub.com/) community for providing accessible environments for learning and practicing penetration testing.
