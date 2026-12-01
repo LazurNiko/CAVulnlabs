@@ -63,7 +63,7 @@ CAVulnlabs/
 
 ## Tools
 
-Kali Linux, VirtualBox, Nmap, Netdiscover, Dirb, Gobuster, Burp Suite, Hydra, WPScan, MySQL, GCC, CyberChef, Netcat, and other tools used throughout individual labs.
+Kali Linux, VirtualBox, Nmap, Netdiscover, Dirb, Gobuster, fcrackzip, Burp Suite, Hydra, WPScan, MySQL, GCC, CyberChef, Netcat, and other tools used throughout individual labs.
 
 ---
 
