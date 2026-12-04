@@ -20,7 +20,8 @@ Each write-up documents the penetration testing process, from reconnaissance and
 | [AC-HackMePlease](./AC-HackMePlease/) | Walkthrough of the HackMePlease vulnerable machine | Easy/Medium |
 | [AC-ICA1](./AC-ICA1/) | Walkthrough of the Project ICA: 1 machine | Easy |
 | [AC-Chronos](./AC-Chronos/) | Walkthrough of the Chronos: 1 machine | Medium |
-| [AC-Corrosion2](./AC-Corrosion2/) | Walkthrough of the Corrosion 2 machine | Medium — Coming soon |
+| [AC-Corrosion2](./AC-Corrosion2/) | Walkthrough of the Corrosion 2 machine | Medium |
+| [AC-MoneyBox](./MoneyBox/) | Walkthrough of the MoneyBox machine | Medium — Coming soon |
 
 ---
 
@@ -37,7 +38,8 @@ CAVulnlabs/
 ├── AC-HackMePlease/
 ├── AC-ICA1/
 ├── AC-Chronos/
-└── AC-Corrosion2/
+├── AC-Corrosion2/
+└── AC-MoneyBox/
 ```
 
 ---
