@@ -221,7 +221,7 @@ This is an important finding because web application configuration files can con
 We attempt to use the discovered credentials to connect to the MySQL server.
 
 ```bash
-mysql -h 192.168.56.114 -u Admin -p --ssl-mode=DISABLED
+mysql -h 192.168.56.114 -u Admin -p --ssl=0
 ```
 
 Enter the password when prompted with `Enter password:`.
