@@ -21,8 +21,8 @@ Each write-up documents the penetration testing process, from reconnaissance and
 | [AC-ICA1](./AC-ICA1/) | Walkthrough of the Project ICA: 1 machine | Easy |
 | [AC-Chronos](./AC-Chronos/) | Walkthrough of the Chronos: 1 machine | Medium |
 | [AC-Corrosion2](./AC-Corrosion2/) | Walkthrough of the Corrosion 2 machine | Medium |
-| [AC-MoneyBox](./MoneyBox/) | Walkthrough of the MoneyBox machine | Easy |
-| [AC-LazyAdmin](./LazySysAdmin/) | Walkthrough of the MoneyBox machine - Coming soon | Medium |
+| [AC-MoneyBox](./AC-MoneyBox/) | Walkthrough of the MoneyBox machine | Easy |
+| [AC-LazyAdmin](./AC-LazySysAdmin/) | Walkthrough of the MoneyBox machine | Easy / Medium |
 
 ---
 
@@ -41,7 +41,7 @@ CAVulnlabs/
 ├── AC-Chronos/
 ├── AC-Corrosion2/
 ├── AC-MoneyBox/
-└── AC-LazySysAdmin/ soon
+└── AC-LazySysAdmin
 ```
 
 ---
