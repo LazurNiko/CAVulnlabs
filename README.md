@@ -25,6 +25,7 @@ Each write-up documents the penetration testing process, from reconnaissance and
 | [AC-LazyAdmin](./AC-LazySysAdmin/) | Walkthrough of the LazySysAdmin: 1 machine | Easy / Medium |
 | [AC-Jangow](./AC-Jangow/) | Walkthrough of the Jangow: 1.0.1 machine | Easy |
 | [AC-Vikings](./AC-Vikings1/) | Walkthrough of the Vikings: 1 machine | Medium |
+| [AC-DoubleTrouble](./AC-DoubleTrouble/) | Walkthrough of the DoubleTrouble: 1 machine soon | Easy |
 
 ---
 
@@ -45,7 +46,8 @@ CAVulnlabs/
 ├── AC-MoneyBox/
 ├── AC-LazySysAdmin/
 ├── AC-Jangow/
-└── AC-Vikings1/
+├── AC-Vikings1/
+└── AC-DoubleTrouble/
 
 ```
 
