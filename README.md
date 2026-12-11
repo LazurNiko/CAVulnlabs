@@ -23,7 +23,8 @@ Each write-up documents the penetration testing process, from reconnaissance and
 | [AC-Corrosion2](./AC-Corrosion2/) | Walkthrough of the Corrosion: 2 machine | Medium |
 | [AC-MoneyBox](./AC-MoneyBox/) | Walkthrough of the MoneyBox machine | Easy |
 | [AC-LazyAdmin](./AC-LazySysAdmin/) | Walkthrough of the LazySysAdmin: 1 machine | Easy / Medium |
-| [AC-Jangow](./AC-Jangow/) | Walkthrough of the Jangow: 1.0.1 machine - Soon | Easy |
+| [AC-Jangow](./AC-Jangow/) | Walkthrough of the Jangow: 1.0.1 machine | Easy |
+| [AC-Vikings](./AC-Vikings1/) | Walkthrough of the Vikings: 1 machine | Medium |
 
 ---
 
@@ -43,7 +44,9 @@ CAVulnlabs/
 ├── AC-Corrosion2/
 ├── AC-MoneyBox/
 ├── AC-LazySysAdmin/
-└── AC-Jangow/
+├── AC-Jangow/
+└── AC-Vikings1/
+
 ```
 
 ---
