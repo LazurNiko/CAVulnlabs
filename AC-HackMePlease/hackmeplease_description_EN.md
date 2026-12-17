@@ -319,7 +319,7 @@ Checking sudo privileges:
 ```bash
 sudo -l
 ```
-![sudo_saket](/AC-HackMePlease/src/sudoL.png)
+![sudo -l](/AC-HackMePlease/src/sudoL.png)
  
 It turned out that the user `saket` has **full passwordless sudo privileges**, which allows running any commands as root.
  

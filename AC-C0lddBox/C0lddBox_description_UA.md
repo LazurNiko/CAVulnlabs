@@ -98,8 +98,9 @@ nc -lvnp 4444
 ![reverse-shell-execution](/AC-C0lddBox/src/revshell_execution.png)
 
 Команда **`pty.spawn("/bin/bash")` покращує таку оболонку**, перетворюючи її на більш «справжню» інтерактивну сесію Bash.
-
+```sh
 python3 -c 'import pty; pty.spawn("/bin/bash")'
+```
  Як результат отримуємо повноцінний командний рядок bash:
 
 ![upgaradeshell](/AC-C0lddBox/src/shellupgrade.png)

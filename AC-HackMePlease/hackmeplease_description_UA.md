@@ -330,12 +330,13 @@ ls /home
 su saket
 ```
 ![su_saket](/AC-HackMePlease/src/homesaket.png)
+
 Перевірка sudo-привілеїв:
 
 ```bash
 sudo -l
 ```
-![sudo_saket](/AC-HackMePlease/src/sudoL.png)
+![sudo -l](/AC-HackMePlease/src/sudoL.png)
 
 Виявилося, що користувач `saket` має **повні sudo-права без пароля**, що дозволяє виконувати будь-які команди від імені root.
 
